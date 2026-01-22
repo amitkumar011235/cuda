@@ -1,0 +1,5 @@
+test whether gpu is available and cuda compiler is available command :
+nvidia-smi && nvcc --version
+
+compile the cuda code command : 
+nvcc cuda_test.cu -O2 -o cuda_test
